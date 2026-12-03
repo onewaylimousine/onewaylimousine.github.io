@@ -1,0 +1,81 @@
+html, body { margin: 0; background: #0b0b0c; }
+.ow { --g: #d4af37; --g2: #f1d98a; --bk: #0b0b0c; --bk2: #151517; color: #f4f1ea; background: var(--bk); font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", "Noto Sans", Arial, sans-serif; line-height: 1.6; overflow-x: hidden; }
+.ow * { box-sizing: border-box; }
+.ow h1, .ow h2, .ow h3, .ow p { margin: 0; }
+.ow-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 12px 20px; background: var(--bk); border-bottom: 1px solid #2a2618; }
+.ow-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .12em; color: var(--g); }
+.ow-brand img { width: 44px; height: 44px; border-radius: 50%; }
+.ow-nav { display: flex; gap: 6px; }
+.ow-nav button, .ow-lang button { background: none; border: 0; color: #d8d3c4; font: inherit; font-size: 14px; padding: 0 10px; min-height: 44px; cursor: pointer; }
+.ow-lang { display: flex; border: 1px solid #3a341f; border-radius: 999px; overflow: hidden; }
+.ow-lang button[aria-pressed="true"] { background: var(--g); color: #111; font-weight: 700; }
+.ow-hero { background: radial-gradient(circle at 80% 0%, #2a2308, var(--bk) 65%); }
+.ow-hero-img { display: block; width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 20px 28px; border-radius: 28px; }
+.ow-hero-in { padding: 36px 24px 24px; margin-inline: auto; max-width: 1060px; max-width: 760px; width: 100%; }
+.ow-tag { display: inline-block; color: var(--g2); font-size: 14px; border: 1px solid var(--g); border-radius: 999px; padding: 2px 14px; margin-bottom: 14px; background: rgba(0,0,0,.4); }
+.ow h1 { display: flex; flex-direction: column; font-size: clamp(30px, 8vw, 54px); line-height: 1.15; }
+.ow h1 span { font-weight: 400; color: #fff; }
+.ow h1 b { color: var(--g); }
+.ow-hero p { margin-top: 14px; font-size: 17px; color: #e8e4d8; max-width: 560px; }
+.ow-hero-img { object-fit: cover; }
+.ow-fleet { text-align: center; padding-top: 8px; }
+.ow-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.ow-btn { gap: 8px; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: linear-gradient(180deg, var(--g2), var(--g)); color: #1a1405; font-weight: 700; text-decoration: none; font-size: 16px; }
+.ow-btn.ow-ghost { background: transparent; color: var(--g2); border: 1px solid var(--g); }
+.ow-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 20px; background: var(--bk2); text-align: center; }
+.ow-stats strong { display: block; color: var(--g); font-size: 26px; }
+.ow-stats span { font-size: 13px; color: #b9b4a4; }
+.ow-sec { padding: 48px 20px; max-width: 1100px; margin: 0 auto; }
+.ow-sec h2, .ow-book h2 { font-size: clamp(26px, 6vw, 38px); color: var(--g); margin-bottom: 8px; }
+.ow-lead { color: #b9b4a4; margin-bottom: 24px; }
+.ow-cards { display: grid; gap: 18px; grid-template-columns: 1fr; }
+.ow-card { background: var(--bk2); border: 1px solid #2a2618; border-radius: 18px; overflow: hidden; }
+.ow-card img { display: block; width: 100%; height: 220px; object-fit: cover; object-position: center 30%; }
+.ow-card div { padding: 18px; }
+.ow-card h3 { font-size: 20px; color: #fff; margin-bottom: 6px; }
+.ow-card p { color: #c9c4b4; font-size: 15px; }
+.ow-chips { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.ow-chips li { border: 1px solid var(--g); color: var(--g2); border-radius: 999px; padding: 6px 16px; font-size: 14px; }
+.ow-dark { max-width: none; background: var(--bk2); }
+.ow-dark > * { max-width: 1060px; margin-inline: auto; }
+.ow-dark h2 { margin-bottom: 24px; }
+.ow-why { display: grid; gap: 22px; grid-template-columns: 1fr; }
+.ow-why h3 { font-size: 18px; color: #fff; margin: 8px 0 4px; }
+.ow-why p { color: #b9b4a4; font-size: 15px; }
+.ow-n { display: inline-flex; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--g); color: var(--g); align-items: center; justify-content: center; font-weight: 700; }
+
+.ow-fleet img { width: 100%; border-radius: 18px; border: 1px solid #2a2618; }
+.ow-book { text-align: center; padding: 56px 20px; background: radial-gradient(circle at 50% 0%, #2a2308, var(--bk) 70%); }
+.ow-book p { max-width: 520px; margin: 0 auto; color: #d8d3c4; }
+.ow-book .ow-actions { justify-content: center; }
+.ow-bl { width: 72px; height: 72px; border-radius: 50%; margin-bottom: 12px; }
+.ow-book small { display: block; margin-top: 16px; color: #b9b4a4; }
+.ow-foot { text-align: center; padding: 18px; color: #8d8878; font-size: 13px; border-top: 1px solid #2a2618; }
+@media (min-width: 760px) {
+  .ow-cards { grid-template-columns: repeat(3, 1fr); }
+  .ow-why { grid-template-columns: repeat(4, 1fr); }
+  .ow-hero-in { padding: 64px 48px 32px; }
+  .ow-bar { padding: 12px 48px; }
+}
+
+.ow-cars { display: grid; gap: 20px; grid-template-columns: 1fr; }
+.ow-car { background: var(--bk2); border: 1px solid #3a341f; border-radius: 20px; overflow: hidden; }
+.ow-car img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.ow-car div { padding: 18px; }
+.ow-car small { color: var(--g); letter-spacing: .06em; }
+.ow-car h3 { font-size: 22px; margin: 2px 0 6px; color: #fff; }
+.ow-car p { color: #c9c4b4; font-size: 15px; margin-bottom: 16px; }
+.ow-how { display: grid; gap: 22px; grid-template-columns: 1fr; }
+.ow-how h3 { font-size: 18px; color: #fff; margin: 8px 0 4px; }
+.ow-how p { color: #b9b4a4; font-size: 15px; }
+.ow-routes li { background: var(--bk2); }
+.ow-faq details { border-bottom: 1px solid #2a2618; padding: 4px 0; }
+.ow-faq summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: #fff; }
+.ow-faq details p { color: #c9c4b4; padding-bottom: 12px; }
+.ow-foot p { max-width: 640px; margin: 0 auto 8px; font-size: 12px; color: #6f6b5e; }
+.ow-foot { padding-bottom: 90px; }
+.ow-fab { position: sticky; bottom: 14px; display: block; width: max-content; max-width: calc(100% - 28px); margin: -64px 14px 14px auto; background: linear-gradient(180deg, var(--g2), var(--g)); color: #1a1405; font-weight: 700; padding: 14px 24px; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,.5); }
+.ow[dir="rtl"] .ow-fab { margin-inline: auto 14px; margin-inline-start: 14px; margin-inline-end: auto; }
+@media (min-width: 760px) { .ow-cars { grid-template-columns: repeat(3, 1fr); } .ow-how { grid-template-columns: repeat(3, 1fr); } }
+
+.ow-fab{display:none}
