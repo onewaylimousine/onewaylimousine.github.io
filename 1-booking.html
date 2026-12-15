@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حجز مشوار | وان واي ليموزين الغردقة</title>
+<meta name="description" content="احجز مشوارك مع وان واي ليموزين الغردقة: اكتب الاسم والموبايل ونقطة الانطلاق والوصول والتاريخ والوقت وعدد الركاب، والرسالة تجهز لوحدها على واتساب. Book your transfer in Hurghada.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://onewaylimousine.github.io/booking.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="One Way Limousine">
+<meta property="og:title" content="حجز مشوار | One Way Limousine Hurghada">
+<meta property="og:description" content="احجز مشوارك في الغردقة: رسالة واتساب جاهزة بكل التفاصيل. Airport transfer booking, Hurghada.">
+<meta property="og:url" content="https://onewaylimousine.github.io/booking.html">
+<meta property="og:image" content="https://onewaylimousine.github.io/1-og.jpg">
+<link rel="icon" href="img/9-logo.png"><link rel="stylesheet" href="style.css">
+<style>
+body{background:#0b0b0c}
+.bk-wrap{min-height:100vh;display:flex;flex-direction:column}
+.bk-bar{position:sticky;top:0;z-index:5;background:#0b0b0c;border-bottom:1px solid #2a2618;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 18px}
+.bk-brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em;color:#d4af37;text-decoration:none}
+.bk-brand img{width:44px;height:44px;border-radius:50%}
+.bk-right{display:flex;align-items:center;gap:10px}
+.bk-back{color:#d8d3c4;text-decoration:none;font-size:14px;min-height:44px;display:inline-flex;align-items:center;padding:0 8px}
+.bk-back:hover{color:#f1d98a}
+.bk-lang{display:flex;border:1px solid #3a341f;border-radius:999px;overflow:hidden}
+.bk-lang button{background:none;border:0;color:#d8d3c4;font:inherit;font-size:14px;padding:0 10px;min-height:44px;cursor:pointer}
+.bk-lang button[aria-pressed="true"]{background:#d4af37;color:#111;font-weight:700}
+.bk-main{flex:1;width:100%;max-width:640px;margin:0 auto;padding:26px 18px 40px}
+.bk-head{text-align:center;margin-bottom:22px}
+.bk-tag{display:inline-block;color:#f1d98a;font-size:13px;border:1px solid #d4af37;border-radius:999px;padding:2px 14px;margin-bottom:14px;background:rgba(0,0,0,.4)}
+.bk-head h1{font-size:clamp(27px,7vw,38px);line-height:1.2;color:#fff;margin:0 0 10px}
+.bk-head h1 b{color:#d4af37}
+.bk-head p{color:#b9b4a4;font-size:15px;margin:0;line-height:1.65}
+#bk{background:#151517;border:1px solid #2a2618;border-radius:18px;padding:18px}
+.bk-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.bk-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.bk-field>span{font-size:14px;color:#d8d3c4;font-weight:600}
+.bk-field>span i{color:#d4af37;font-style:normal}
+.bk-field input,.bk-field select{width:100%;min-height:50px;padding:0 14px;border-radius:12px;border:1px solid #3a341f;background:#0b0b0c;color:#f4f1ea;font:inherit;font-size:16px;outline:none;-webkit-appearance:none;appearance:none}
+.bk-field select{background-image:linear-gradient(45deg,transparent 50%,#d4af37 50%),linear-gradient(135deg,#d4af37 50%,transparent 50%);background-position:calc(0% + 20px) calc(50% + 2px),calc(0% + 26px) calc(50% + 2px);background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-inline-start:40px}
+html[dir="ltr"] .bk-field select{background-position:calc(100% - 20px) calc(50% + 2px),calc(100% - 26px) calc(50% + 2px);padding-inline-start:14px;padding-inline-end:40px}
+.bk-field input:focus,.bk-field select:focus{border-color:#d4af37;box-shadow:0 0 0 3px rgba(212,175,55,.16)}
+.bk-field input::placeholder{color:#6f6b5e}
+.bk-field input[type=date],.bk-field input[type=time]{color-scheme:dark}
+.bk-field .err{color:#ff8f7a;font-size:13px;min-height:0;display:none}
+.bk-field.bad input,.bk-field.bad select{border-color:#c0503a}
+.bk-field.bad .err{display:block}
+.bk-note{color:#8d8878;font-size:13px;margin-top:-2px}
+.bk-submit{width:100%;margin-top:18px;border:0;cursor:pointer;font:inherit;font-size:17px;gap:10px}
+.bk-submit svg{width:22px;height:22px;flex:0 0 auto;fill:currentColor}
+.bk-hint{color:#b9b4a4;font-size:13.5px;text-align:center;margin:14px 0 0;line-height:1.6}
+.bk-chips{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0;margin:22px 0 0}
+.bk-chips li{border:1px solid #3a341f;color:#c9c4b4;border-radius:999px;padding:6px 14px;font-size:13px}
+.bk-alt{text-align:center;color:#b9b4a4;font-size:14px;margin:18px 0 0}
+.bk-alt a{color:#f1d98a;text-decoration:none;font-weight:700}
+.bk-foot{text-align:center;color:#6f6b5e;font-size:12px;padding:16px 18px 26px;border-top:1px solid #2a2618}
+@media (min-width:600px){.bk-grid{grid-template-columns:1fr 1fr}.bk-full{grid-column:1 / -1}#bk{padding:24px}}
+</style>
+</head>
+<body>
+<div class="ow bk-wrap" id="wrap" dir="rtl">
+  <header class="bk-bar">
+    <a class="bk-brand" href="./"><img src="img/9-logo.png" alt="One Way Limousine"><span>ONE WAY</span></a>
+    <div class="bk-right">
+      <a class="bk-back" href="./" data-i18n="back">الرئيسية</a>
+      <div class="bk-lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" aria-pressed="true">العربية</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="bk-main">
+    <div class="bk-head">
+      <span class="bk-tag" data-i18n="tag">الغردقة · ليموزين خاص</span>
+      <h1><span data-i18n="h1a">احجز</span> <b data-i18n="h1b">مشوارك</b></h1>
+      <p data-i18n="lead">اكتب بياناتك، والرسالة هتتجهز لوحدها على واتساب. ابعت الرسالة ونرد عليك بالسعر ونأكد الحجز.</p>
+    </div>
+
+    <form id="bk" novalidate autocomplete="on">
+      <div class="bk-grid">
+        <label class="bk-field bk-full" for="f-name"><span data-i18n="lName">الاسم <i>*</i></span>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <small class="err" data-err="name"></small>
+        </label>
+
+        <label class="bk-field bk-full" for="f-phone"><span data-i18n="lPhone">رقم الموبايل (واتساب) <i>*</i></span>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" required>
+          <small class="err" data-err="phone"></small>
+        </label>
+
+        <label class="bk-field" for="f-from"><span data-i18n="lFrom">من (مكان الانطلاق) <i>*</i></span>
+          <input id="f-from" name="from" type="text" autocomplete="off" required>
+          <small class="err" data-err="from"></small>
+        </label>
+
+        <label class="bk-field" for="f-to"><span data-i18n="lTo">إلى (مكان الوصول) <i>*</i></span>
+          <input id="f-to" name="to" type="text" autocomplete="off" required>
+          <small class="err" data-err="to"></small>
+        </label>
+
+        <label class="bk-field" for="f-date"><span data-i18n="lDate">التاريخ <i>*</i></span>
+          <input id="f-date" name="date" type="date" required>
+          <small class="err" data-err="date"></small>
+        </label>
+
+        <label class="bk-field" for="f-time"><span data-i18n="lTime">الوقت <i>*</i></span>
+          <input id="f-time" name="time" type="time" required>
+          <small class="err" data-err="time"></small>
+        </label>
+
+        <label class="bk-field bk-full" for="f-pax"><span data-i18n="lPax">عدد الركاب <i>*</i></span>
+          <select id="f-pax" name="pax" required></select>
+          <small class="bk-note" data-i18n="paxNote">١–٤ راكب سيدان، ٥–٧ عربية عائلية، ٨–١٤ هاي اس.</small>
+          <small class="err" data-err="pax"></small>
+        </label>
+      </div>
+
+      <button class="ow-btn bk-submit" type="submit">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.97L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+        <span data-i18n="send">ابعت الطلب على واتساب</span>
+      </button>
+      <p class="bk-hint" data-i18n="hint">هيفتح واتساب على رقمنا والرسالة جاهزة بكل التفاصيل. مفيش دفع أونلاين، والسعر بنأكده معاك على واتساب.</p>
+    </form>
+
+    <ul class="bk-chips">
+      <li data-i18n="c1">خدمة ٢٤ ساعة</li>
+      <li data-i18n="c2">رد سريع على واتساب</li>
+      <li data-i18n="c3">مفيش دفع مقدم</li>
+    </ul>
+    <p class="bk-alt"><span data-i18n="orCall">أو كلمنا مباشرة:</span> <a href="tel:+201010250849" dir="ltr">01010250849</a></p>
+  </main>
+
+  <footer class="bk-foot">© One Way Limousine · Hurghada, Egypt</footer>
+</div>
+
+<script>
+(function(){
+  var WA_NUM='201010250849', PHONE='01010250849';
+
+  var I18N={
+    ar:{dir:'rtl',title:'حجز مشوار | وان واي ليموزين الغردقة',
+      desc:'احجز مشوارك مع وان واي ليموزين الغردقة: اكتب الاسم والموبايل ونقطة الانطلاق والوصول والتاريخ والوقت وعدد الركاب، والرسالة تجهز لوحدها على واتساب.',
+      back:'الرئيسية',tag:'الغردقة · ليموزين خاص',h1a:'احجز',h1b:'مشوارك',
+      lead:'اكتب بياناتك، والرسالة هتتجهز لوحدها على واتساب. ابعت الرسالة ونرد عليك بالسعر ونأكد الحجز.',
+      lName:'الاسم',lPhone:'رقم الموبايل (واتساب)',lFrom:'من (مكان الانطلاق)',lTo:'إلى (مكان الوصول)',
+      lDate:'التاريخ',lTime:'الوقت',lPax:'عدد الركاب',
+      paxNote:'١–٤ راكب سيدان، ٥–٧ عربية عائلية، ٨–١٤ هاي اس.',paxPick:'اختار عدد الركاب',paxOne:'راكب واحد',
+      send:'ابعت الطلب على واتساب',
+      hint:'هيفتح واتساب على رقمنا والرسالة جاهزة بكل التفاصيل. مفيش دفع أونلاين، والسعر بنأكده معاك على واتساب.',
+      c1:'خدمة ٢٤ ساعة',c2:'رد سريع على واتساب',c3:'مفيش دفع مقدم',orCall:'أو كلمنا مباشرة:',
+      phName:'مثال: أحمد محمد',phPhone:'01xxxxxxxxx',phFrom:'مطار الغردقة',phTo:'فندق في الغردقة',
+      errName:'اكتب اسمك',errPhone:'اكتب رقم موبايل صح',errFrom:'اكتب مكان الانطلاق',errTo:'اكتب مكان الوصول',
+      errDate:'اختار التاريخ',errTime:'اختار الوقت',errPax:'اختار عدد الركاب',
+      msgHead:'طلب حجز وان واي ليموزين',msgName:'الاسم',msgPhone:'الموبايل',msgFrom:'من',msgTo:'إلى',
+      msgDate:'التاريخ',msgTime:'الوقت',msgPax:'عدد الركاب'},
+    en:{dir:'ltr',title:'Book a ride | One Way Limousine Hurghada',
+      desc:'Book your transfer with One Way Limousine Hurghada: name, phone, pickup, drop-off, date, time and passengers. The message is ready for WhatsApp.',
+      back:'Home',tag:'Hurghada · Private limousine',h1a:'Book',h1b:'your ride',
+      lead:'Fill in your details and the message is ready for WhatsApp. Send it and we reply with the price and confirm your booking.',
+      lName:'Name',lPhone:'Phone (WhatsApp)',lFrom:'Pickup point',lTo:'Destination',
+      lDate:'Date',lTime:'Time',lPax:'Passengers',
+      paxNote:'1–4 sedan, 5–7 family car, 8–14 Toyota Hiace.',paxPick:'Choose passengers',paxOne:'1 passenger',
+      send:'Send on WhatsApp',
+      hint:'WhatsApp opens on our number with all the details filled in. No online payment, and we confirm the price with you on WhatsApp.',
+      c1:'24/7 service',c2:'Fast reply on WhatsApp',c3:'No prepayment',orCall:'Or call us:',
+      phName:'e.g. Ahmed Mohamed',phPhone:'01xxxxxxxxx',phFrom:'Hurghada Airport',phTo:'Hotel in Hurghada',
+      errName:'Enter your name',errPhone:'Enter a valid phone number',errFrom:'Enter the pickup point',errTo:'Enter the destination',
+      errDate:'Choose the date',errTime:'Choose the time',errPax:'Choose the number of passengers',
+      msgHead:'One Way Limousine booking request',msgName:'Name',msgPhone:'Phone',msgFrom:'Pickup',msgTo:'Destination',
+      msgDate:'Date',msgTime:'Time',msgPax:'Passengers'},
+    de:{dir:'ltr',title:'Fahrt buchen | One Way Limousine Hurghada',
+      desc:'Fahrt buchen bei One Way Limousine Hurghada: Name, Telefon, Abholung, Ziel, Datum, Uhrzeit und Personen. Die Nachricht ist für WhatsApp fertig.',
+      back:'Startseite',tag:'Hurghada · Privater Limousinenservice',h1a:'Fahrt',h1b:'buchen',
+      lead:'Daten eintragen, die Nachricht ist für WhatsApp fertig. Absenden, wir antworten mit dem Preis und bestätigen die Buchung.',
+      lName:'Name',lPhone:'Telefon (WhatsApp)',lFrom:'Abholung',lTo:'Ziel',
+      lDate:'Datum',lTime:'Uhrzeit',lPax:'Personen',
+      paxNote:'1–4 Limousine, 5–7 Familienwagen, 8–14 Toyota Hiace.',paxPick:'Personen wählen',paxOne:'1 Person',
+      send:'Per WhatsApp senden',
+      hint:'WhatsApp öffnet sich mit allen Angaben. Keine Online-Zahlung, den Preis bestätigen wir per WhatsApp.',
+      c1:'24/7 Service',c2:'Schnelle Antwort per WhatsApp',c3:'Keine Vorauszahlung',orCall:'Oder rufen Sie an:',
+      phName:'z. B. Ahmed Mohamed',phPhone:'01xxxxxxxxx',phFrom:'Flughafen Hurghada',phTo:'Hotel in Hurghada',
+      errName:'Bitte Namen eingeben',errPhone:'Bitte gültige Telefonnummer eingeben',errFrom:'Bitte Abholort eingeben',errTo:'Bitte Ziel eingeben',
+      errDate:'Bitte Datum wählen',errTime:'Bitte Uhrzeit wählen',errPax:'Bitte Personenzahl wählen',
+      msgHead:'One Way Limousine Buchungsanfrage',msgName:'Name',msgPhone:'Telefon',msgFrom:'Abholung',msgTo:'Ziel',
+      msgDate:'Datum',msgTime:'Uhrzeit',msgPax:'Personen'}
+  };
+
+  var form=document.getElementById('bk');
+  var el={name:'f-name',phone:'f-phone',from:'f-from',to:'f-to',date:'f-date',time:'f-time',pax:'f-pax'};
+  var pax=document.getElementById('f-pax');
+  var lang='ar';
+
+  function setText(sel,txt){var n=document.querySelector(sel);if(n)n.textContent=txt;}
+
+  function buildPax(t){
+    var keep=pax.value;
+    pax.innerHTML='<option value="">'+t.paxPick+'</option>';
+    for(var i=1;i<=14;i++){
+      var o=document.createElement('option');
+      o.value=String(i);
+      o.textContent=(i===1&&t.paxOne)?t.paxOne:String(i);
+      pax.appendChild(o);
+    }
+    pax.value=keep||'';
+  }
+
+  function apply(l){
+    lang=l;var t=I18N[l];
+    document.documentElement.lang=l;document.documentElement.dir=t.dir;
+    document.getElementById('wrap').dir=t.dir;
+    document.title=t.title;
+    var d=document.querySelector('meta[name=description]');if(d)d.setAttribute('content',t.desc);
+    document.querySelectorAll('[data-i18n]').forEach(function(n){
+      var k=n.getAttribute('data-i18n'); if(t[k]!=null)n.textContent=t[k];
+    });
+    var ph={name:'phName',phone:'phPhone',from:'phFrom',to:'phTo'};
+    Object.keys(ph).forEach(function(k){
+      var f=document.getElementById(el[k]);
+      if(f&&t[ph[k]]!=null)f.setAttribute('placeholder',t[ph[k]]);
+    });
+    buildPax(t);
+    document.querySelectorAll('.bk-lang button').forEach(function(b){
+      b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===l));
+    });
+    Object.keys(el).forEach(function(k){clearErr(k);});
+    try{localStorage.setItem('lang',l);}catch(e){}
+  }
+
+  function field(k){return document.getElementById(el[k]);}
+  function wrapOf(k){return field(k).closest('.bk-field');}
+  function clearErr(k){var w=wrapOf(k);if(w)w.classList.remove('bad');var e=document.querySelector('[data-err="'+k+'"]');if(e)e.textContent='';}
+  function setErr(k,msg){var w=wrapOf(k);if(w)w.classList.add('bad');var e=document.querySelector('[data-err="'+k+'"]');if(e)e.textContent=msg;}
+
+  function validate(){
+    var t=I18N[lang],ok=true;
+    Object.keys(el).forEach(function(k){clearErr(k);});
+    if(field('name').value.trim().length<2){setErr('name',t.errName);ok=false;}
+    var digits=field('phone').value.replace(/[^0-9]/g,'');
+    if(digits.length<8||digits.length>15){setErr('phone',t.errPhone);ok=false;}
+    if(field('from').value.trim().length<2){setErr('from',t.errFrom);ok=false;}
+    if(field('to').value.trim().length<2){setErr('to',t.errTo);ok=false;}
+    if(!field('date').value){setErr('date',t.errDate);ok=false;}
+    if(!field('time').value){setErr('time',t.errTime);ok=false;}
+    if(!field('pax').value){setErr('pax',t.errPax);ok=false;}
+    return ok;
+  }
+
+  function message(){
+    var t=I18N[lang];
+    var lines=[
+      t.msgHead,
+      t.msgName+': '+field('name').value.trim(),
+      t.msgPhone+': '+field('phone').value.trim(),
+      t.msgFrom+': '+field('from').value.trim(),
+      t.msgTo+': '+field('to').value.trim(),
+      t.msgDate+': '+field('date').value,
+      t.msgTime+': '+field('time').value,
+      t.msgPax+': '+field('pax').value
+    ];
+    return lines.join('\n');
+  }
+
+  function waUrl(){return 'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(message());}
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!validate()){
+      var bad=document.querySelector('.bk-field.bad input,.bk-field.bad select');
+      if(bad)bad.focus();
+      return;
+    }
+    window.location.href=waUrl();
+  });
+
+  Object.keys(el).forEach(function(k){
+    field(k).addEventListener('input',function(){clearErr(k);});
+    field(k).addEventListener('change',function(){clearErr(k);});
+  });
+
+  document.querySelector('.bk-lang').addEventListener('click',function(e){
+    var b=e.target.closest('button[data-lang]');
+    if(b)apply(b.getAttribute('data-lang'));
+  });
+
+  var today=new Date();
+  var iso=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+  document.getElementById('f-date').setAttribute('min',iso);
+
+  var start='ar';
+  try{
+    var saved=localStorage.getItem('lang');
+    if(saved&&I18N[saved])start=saved;
+    else{
+      var nav=(navigator.language||'').toLowerCase();
+      start=nav.indexOf('de')===0?'de':(nav.indexOf('en')===0?'en':'ar');
+    }
+  }catch(e){}
+  apply(I18N[start]?start:'ar');
+
+  window.owBookingDebug={message:message,url:waUrl};
+})();
+</script>
+</body></html>
