@@ -79,3 +79,6 @@ html, body { margin: 0; background: #0b0b0c; }
 @media (min-width: 760px) { .ow-cars { grid-template-columns: repeat(3, 1fr); } .ow-how { grid-template-columns: repeat(3, 1fr); } }
 
 .ow-fab{display:none}
+.ow-nav a{color:#f1d98a;text-decoration:none;font-size:14px;padding:0 10px;min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+.ow-nav a:hover{color:#fff}
+@media (max-width:420px){.ow-nav a{font-size:13px;padding:0 6px}}
