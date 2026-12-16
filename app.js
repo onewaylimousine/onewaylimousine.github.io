@@ -1,38 +1,121 @@
 const PHONE='01010250849', WA='https://wa.me/201010250849';
 const wa=m=>WA+'?text='+encodeURIComponent(m);
-const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const LABEL={ar:'العربية',en:'English',de:'Deutsch'};
-const BOOKLBL={ar:'صفحة الحجز',en:'Book online',de:'Online buchen'};
-const META={ar:['وان واي ليموزين الغردقة | توصيل مطار وليموزين','ليموزين خاص في الغردقة: توصيل مطار الغردقة، مشاوير، ورحلات القاهرة وكل المحافظات. احجز على واتساب.'],
-en:['One Way Limousine Hurghada | Airport transfer & private rides','Private limousine in Hurghada: airport transfers, city rides and trips to Cairo and all governorates. Book on WhatsApp.'],
-de:['One Way Limousine Hurghada | Flughafentransfer & Privatfahrten','Privater Limousinenservice in Hurghada: Flughafentransfer, Stadtfahrten und Reisen nach Kairo. Per WhatsApp buchen.']};
+const BOOKLBL={ar:'صفحة الحجز',en:'Booking page',de:'Buchungsseite'};
+
 function render(lang){
-  const t=T[lang]; const root=document.getElementById('root');
-  document.documentElement.lang=lang; document.title=META[lang][0];
-  document.querySelector('meta[name=description]').content=META[lang][1];
-  root.innerHTML=`<div class="ow" dir="${t.dir}" lang="${lang}">
-  <header class="ow-bar"><div class="ow-brand"><img src="img/9-logo.png" alt="One Way Limousine"><span>ONE WAY</span></div>
-   <nav class="ow-nav"><button data-go="services">${t.nav[0]}</button><button data-go="fleet">${t.fleetH}</button><a href="booking.html">${BOOKLBL[lang]}</a></nav>
-   <div class="ow-lang">${['ar','en','de'].map(l=>`<button data-lang="${l}" aria-pressed="${l===lang}">${LABEL[l]}</button>`).join('')}</div></header>
-  <section class="ow-hero"><div class="ow-hero-in"><div class="ow-tag">${t.tag}</div><h1><span>${t.h1a}</span><b>${t.h1b}</b></h1><p>${t.sub}</p>
-   <div class="ow-actions"><a class="ow-btn" href="booking.html">${BOOKLBL[lang]}</a><a class="ow-btn ow-ghost" href="${wa(t.wmsg)}" target="_blank" rel="noopener">${t.cta}</a><a class="ow-btn ow-ghost" href="tel:+2${PHONE}">${t.call} <bdi dir="ltr">${PHONE}</bdi></a></div></div>
-   <img class="ow-hero-img" src="img/8-fleet.jpg" alt="Hyundai Elantra One Way Limousine Hurghada"></section>
-  <section class="ow-stats">${t.stats.map(([a,b])=>`<div><strong>${a}</strong><span>${b}</span></div>`).join('')}</section>
-  <section id="services" class="ow-sec"><h2>${t.svcH}</h2><p class="ow-lead">${t.svcSub}</p><div class="ow-cards">${t.svc.map(s=>`<article class="ow-card"><img src="${s.img}" alt="" loading="lazy"><div><h3>${s.t}</h3><p>${s.d}</p></div></article>`).join('')}</div>
-   <ul class="ow-chips">${t.more.map(m=>`<li>${m}</li>`).join('')}</ul></section>
-  <section id="why" class="ow-sec ow-dark"><h2>${t.whyH}</h2><div class="ow-why">${t.why.map(([a,b],i)=>`<div><span class="ow-n">${i+1}</span><h3>${a}</h3><p>${b}</p></div>`).join('')}</div></section>
-  <section id="fleet" class="ow-sec"><h2>${t.fleetTitle}</h2><p class="ow-lead">${t.fleetD}</p><div class="ow-cars">${t.cars.map(c=>`<article class="ow-car"><img src="${c.img}" alt="${c.n} ${c.m}" loading="lazy"><div><small>${c.m}</small><h3>${c.n}</h3><p>${c.d}</p><a class="ow-btn" href="${wa(t.wmsg+' ('+c.n+')')}" target="_blank" rel="noopener">${t.book1}</a></div></article>`).join('')}</div></section>
-  <section class="ow-sec ow-dark"><h2>${t.howH}</h2><div class="ow-how">${t.how.map(([a,b],i)=>`<div><span class="ow-n">${i+1}</span><h3>${a}</h3><p>${b}</p></div>`).join('')}</div></section>
-  <section class="ow-sec"><h2>${t.routesH}</h2><ul class="ow-chips ow-routes">${t.routes.map(r=>`<li>${r}</li>`).join('')}</ul></section>
-  <section class="ow-sec ow-faq"><h2>${t.faqH}</h2>${t.faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
-  <section id="book" class="ow-book"><img class="ow-bl" src="img/9-logo.png" alt=""><h2>${t.bookH}</h2><p>${t.bookD}</p>
-   <div class="ow-actions"><a class="ow-btn" href="booking.html">${BOOKLBL[lang]}</a><a class="ow-btn ow-ghost" href="${wa(t.wmsg)}" target="_blank" rel="noopener">${t.cta}</a><a class="ow-btn ow-ghost" href="tel:+2${PHONE}"><bdi dir="ltr">${PHONE}</bdi></a></div><small>${t.avail}</small></section>
-  <footer class="ow-foot"><p>${t.seo}</p>${t.footer}</footer></div>`;
+  const t=T[lang], root=document.getElementById('root');
+  document.documentElement.lang=lang;
+  document.documentElement.dir=t.dir;
+  document.title=t.title;
+  const d=document.querySelector('meta[name=description]'); if(d) d.content=t.desc;
+
+  root.innerHTML=`
+  <header class="hd"><div class="hd-in">
+    <a class="hd-brand" href="./"><img src="img/logo.png" alt="One Way Limousine"><span>ONE WAY</span></a>
+    <div class="hd-right">
+      <nav class="lang" role="group" aria-label="Language">${['ar','en','de'].map(l=>`<button type="button" data-lang="${l}" aria-pressed="${l===lang}">${LABEL[l]}</button>`).join('')}</nav>
+      <a class="btn sm" href="booking.html?lang=${lang}">${t.nav.book}</a>
+    </div>
+  </div></header>
+
+  <main>
+  <section class="hero">
+    <picture>
+      <source media="(min-width:720px)" srcset="img/hero-marina-l.jpg">
+      <img src="img/hero-marina-p.jpg" alt="One Way Limousine — Hurghada marina" fetchpriority="high">
+    </picture>
+    <div class="hero-in">
+      <span class="overline">${t.tag}</span>
+      <h1><span>${t.h1a}</span> <b>${t.h1b}</b></h1>
+      <p>${t.sub}</p>
+      <div class="actions">
+        <a class="btn" href="${wa(t.wmsg)}" target="_blank" rel="noopener">${t.cta}</a>
+        <a class="btn ghost" href="booking.html?lang=${lang}">${t.book}</a>
+      </div>
+      <span class="note">${t.note} · <a href="tel:+2${PHONE}" style="color:var(--gold-l);text-decoration:none;font-weight:700" dir="ltr">${PHONE}</a></span>
+    </div>
+  </section>
+
+  <section class="trust"><ul>${t.trust.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></section>
+
+  <section id="services" class="sec white"><div class="wrap">
+    <div class="sec-head"><span class="overline">${t.svcOver}</span><h2>${t.svcH}</h2><p>${t.svcSub}</p></div>
+    <div class="cards">${t.svc.map(s=>`<article class="card"><img src="${s.img}" alt="${s.t}" loading="lazy"><div class="body"><h3>${s.t}</h3><p>${s.d}</p><a class="go" href="${wa(t.wmsg)}" target="_blank" rel="noopener">${t.cta}</a></div></article>`).join('')}</div>
+    <ul class="chips">${t.more.map(m=>`<li>${m}</li>`).join('')}</ul>
+  </div></section>
+
+  <section id="fleet" class="sec ivory2"><div class="wrap">
+    <figure class="fleet-photo"><img src="img/fleet-real.jpg" alt="${t.fleetAlt}" width="1520" height="855" loading="lazy"><figcaption><span class="fp-lead">${t.fleetLead}</span><span class="fp-sizes">${t.fleetSizes.map(x=>`<b>${x}</b>`).join('')}</span></figcaption></figure>
+    <div class="fleet">${t.cars.map(c=>`<article class="car"><img src="${c.img}" alt="${c.n}" loading="lazy"><div class="body"><h3>${c.n}</h3><a class="btn block" href="${wa(t.wmsg+' ('+c.n+')')}" target="_blank" rel="noopener">${t.book1}</a></div></article>`).join('')}</div>
+  </div></section>
+
+  <section class="sec dark"><div class="wrap">
+    <div class="sec-head"><span class="overline">${t.whyOver}</span><h2>${t.whyH}</h2></div>
+    <div class="why">${t.why.map(([n,h,p])=>`<div><b>${n}</b><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+  </div></section>
+
+  <section class="sec white"><div class="wrap">
+    <div class="sec-head"><span class="overline">${t.howOver}</span><h2>${t.howH}</h2></div>
+    <div class="steps">${t.how.map(([h,p],i)=>`<div class="step"><span class="n">${i+1}</span><div><h3>${h}</h3><p>${p}</p></div></div>`).join('')}</div>
+  </div></section>
+
+  <section class="sec ivory2"><div class="wrap">
+    <div class="sec-head"><span class="overline">${t.routesOver}</span><h2>${t.routesH}</h2></div>
+    <ul class="routes">${t.routes.map(r=>`<li>${r}</li>`).join('')}</ul>
+  </div></section>
+
+  <section class="sec white"><div class="wrap">
+    <div class="sec-head"><span class="overline">${t.faqOver}</span><h2>${t.faqH}</h2></div>
+    <div class="faq">${t.faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+  </div></section>
+
+  <section class="close">
+    <picture class="close-fig">
+      <source media="(min-width:720px)" srcset="img/cta-resort-l.jpg">
+      <img src="img/cta-resort-c.jpg" alt="One Way Limousine — hotel transfer in Hurghada" loading="lazy">
+    </picture>
+    <div class="close-in">
+      <img class="mark" src="img/logo.png" alt="One Way Limousine">
+      <h2>${t.bookH}</h2>
+      <p>${t.bookD}</p>
+      <div class="actions">
+        <a class="btn" href="${wa(t.wmsg)}" target="_blank" rel="noopener">${t.cta}</a>
+        <a class="btn ghost" href="booking.html?lang=${lang}">${t.book}</a>
+      </div>
+      <small>${t.avail} · <a href="tel:+2${PHONE}" style="color:var(--gold-l);text-decoration:none;font-weight:700" dir="ltr">${PHONE}</a></small>
+    </div>
+  </section>
+  </main>
+
+  <footer class="ft">
+    <p>${t.seo}</p>
+    <div class="links">
+      <a href="${wa(t.wmsg)}" target="_blank" rel="noopener">WhatsApp ${PHONE}</a>
+      <a href="mailto:onewaylimousineservice@gmail.com">onewaylimousineservice@gmail.com</a>
+    </div>
+    <p style="margin-top:10px">${t.footer}</p>
+  </footer>
+
+  <div class="fab"><a href="${wa(t.wmsg)}" target="_blank" rel="noopener">${t.cta}</a></div>`;
+
+  const hero=document.querySelector('.hero'), fab=document.querySelector('.fab');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(es=>{fab.classList.toggle('show',!es[0].isIntersecting);},{threshold:0.12}).observe(hero);
+  }
 }
+
 document.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
-  if(b.dataset.lang){localStorage.setItem('lang',b.dataset.lang);render(b.dataset.lang);}
-  if(b.dataset.go){document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'});}
+  if(b.dataset.lang){try{localStorage.setItem('lang',b.dataset.lang);}catch(err){} render(b.dataset.lang);}
 });
-let l='ar'; try{l=localStorage.getItem('lang')||((navigator.language||'').startsWith('de')?'de':(navigator.language||'').startsWith('en')?'en':'ar');}catch(e){}
+
+let l='ar';
+try{
+  const q=new URLSearchParams(location.search).get('lang');
+  const s=localStorage.getItem('lang');
+  if(q&&T[q]) l=q;
+  else if(s&&T[s]) l=s;
+  else{const n=(navigator.language||'').toLowerCase(); l=n.startsWith('de')?'de':(n.startsWith('en')?'en':'ar');}
+}catch(e){}
 render(T[l]?l:'ar');
