@@ -37,6 +37,21 @@ function render(lang){
     </div>
   </section>
 
+  <section class="sec app-sec"><div class="wrap app-wrap">
+    <div class="app-ico"><img src="img/logo.png" alt="One Way Limousine"></div>
+    <div class="app-txt">
+      <span class="overline">${t.app.over}</span>
+      <h2>${t.app.h}</h2>
+      <p>${t.app.sub}</p>
+      <ul class="app-list">${t.app.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <div class="app-actions">
+        <a class="btn" href="OneWay-Limousine.apk" download>${t.app.cta}</a>
+        <a class="btn ghost" href="app.html?lang=${lang}">${t.app.more}</a>
+      </div>
+      <p class="app-note">${t.app.note}</p>
+    </div>
+  </div></section>
+
   <section class="trust"><ul>${t.trust.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></section>
 
   <section id="services" class="sec white"><div class="wrap">
