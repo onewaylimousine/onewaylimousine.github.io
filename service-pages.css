@@ -1,0 +1,55 @@
+/* One Way Limousine - service pages (added Dec 2026, used only by /ar/<service>/ and /en/<service>/) */
+.crumbs-wrap{background:var(--ivory)}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:12px 0 0;font-size:12.5px;color:var(--muted)}
+.crumbs a{color:var(--gold-d);text-decoration:none;font-weight:800}
+.crumbs span{color:#a8a294}
+
+.sp-hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.sp-hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sp-hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(12,11,9,.88) 0%,rgba(12,11,9,.72) 52%,rgba(12,11,9,.94) 100%)}
+.sp-hero-in{position:relative;z-index:2;padding:26px 0 32px}
+.sp-hero h1{font-size:clamp(25px,6.8vw,42px);line-height:1.18;font-weight:800;letter-spacing:-.01em;color:#fff}
+.sp-hero p{margin-top:12px;color:#e9e4d6;font-size:15px;max-width:60ch}
+.sp-hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.sp-hero .note{display:block;margin-top:12px;font-size:12.5px;color:#cfc8b4}
+
+.sec-head.sp-faq-head{margin-top:34px}
+.sp-p{margin-top:12px;color:#3b3830;font-size:14.5px;line-height:1.8;max-width:62ch}
+.sp-list{margin:14px 0 0;padding-inline-start:20px;color:#3b3830;font-size:14.5px;line-height:1.8}
+.sp-list li{margin:7px 0}
+
+.sp-steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.sp-steps li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start}
+.sp-steps .n{width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--gold-l);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13.5px}
+.sp-steps p{margin:0;color:#3b3830;font-size:14.5px;line-height:1.75}
+
+.sp-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:13px;background:#fff;
+  border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sp-table th,.sp-table td{padding:9px 9px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+.sp-table th{background:var(--ivory2);font-weight:800;font-size:12px;color:#3b3830}
+.sp-table td:first-child{font-weight:700}
+.sp-table tr:last-child td{border-bottom:0}
+
+.sp-grid{display:grid;gap:12px;margin-top:18px}
+.sp-card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;text-decoration:none;color:var(--text)}
+.sp-card b{display:block;font-size:15px;font-weight:800}
+.sp-card span{display:block;margin-top:3px;color:var(--muted);font-size:12.5px;line-height:1.6}
+.sp-card[aria-current]{border-color:var(--gold);background:#fffdf5}
+
+.lang a{background:none;border:0;color:#d9d2c0;font:inherit;font-size:11.5px;font-weight:700;
+  padding:0 8px;height:30px;display:inline-flex;align-items:center;text-decoration:none;letter-spacing:.02em}
+.lang a[aria-current]{background:var(--gold);color:#161307}
+.fab{display:block}
+
+@media (min-width:720px){
+  .sp-hero-in{padding:38px 0 44px}
+  .sp-hero p{font-size:16.5px}
+  .lang a{font-size:12.5px;padding:0 12px;height:34px}
+  .sp-table{font-size:14.5px}
+  .sp-table th,.sp-table td{padding:12px 14px}
+  .sp-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .sp-p,.sp-list,.sp-steps p{font-size:15px}
+}

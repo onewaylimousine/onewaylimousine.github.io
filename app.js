@@ -78,6 +78,8 @@ function render(lang){
   <section class="sec ivory2"><div class="wrap">
     <div class="sec-head"><span class="overline">${t.routesOver}</span><h2>${t.routesH}</h2></div>
     <ul class="routes">${t.routes.map(r=>`<li>${r}</li>`).join('')}</ul>
+    <div class="sec-head" style="margin-top:32px"><span class="overline">${t.svcPages.over}</span><h2>${t.svcPages.h}</h2></div>
+    <ul class="routes">${t.svcPages.items.map(p=>`<li><a href="${p.href}" style="text-decoration:none;color:inherit">${p.t}</a></li>`).join('')}</ul>
   </div></section>
 
   <section class="sec white"><div class="wrap">

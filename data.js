@@ -43,7 +43,14 @@ ar:{
   avail:'متاحين ٢٤ ساعة · الغردقة',
   wmsg:'مرحبا، عايز أحجز مشوار مع وان واي ليموزين.',
   seo:'وان واي ليموزين: خدمة ليموزين وتوصيل مطار الغردقة، مشاوير الغردقة، ورحلات الغردقة القاهرة بعربيات ٤ أو ٧ أو ١٤ راكب.',
-  footer:'وان واي ليموزين · الغردقة'
+  footer:'وان واي ليموزين · الغردقة',
+  svcPages:{over:'صفحات الخدمات',h:'تفاصيل كل خدمة',items:[
+    {t:'توصيل مطار الغردقة',href:'/ar/hurghada-airport-transfer/'},
+    {t:'مطار القاهرة والغردقة ⇄ القاهرة',href:'/ar/hurghada-cairo-transfer/'},
+    {t:'مطار مرسى علم والغردقة ⇄ مرسى علم',href:'/ar/marsa-alam-airport-transfer/'},
+    {t:'الغردقة ⇄ الأقصر ورحلة يوم واحد',href:'/ar/hurghada-luxor-transfers/'},
+    {t:'توصيل سفاجة وميناء سفاجة',href:'/ar/safaga-transfers/'}
+  ]},
 },
 en:{
   dir:'ltr', title:'One Way Limousine Hurghada | Airport transfer & private rides',
@@ -89,7 +96,14 @@ en:{
   avail:'Available 24 hours · Hurghada',
   wmsg:'Hello, I would like to book a ride with One Way Limousine.',
   seo:'One Way Limousine: private limousine, Hurghada airport transfer, Hurghada to Cairo transfer and city rides, in 4, 7 or 14-seat cars.',
-  footer:'One Way Limousine · Hurghada, Egypt'
+  footer:'One Way Limousine · Hurghada, Egypt',
+  svcPages:{over:'Service pages',h:'Details for each service',items:[
+    {t:'Hurghada airport transfers',href:'/en/hurghada-airport-transfer/'},
+    {t:'Cairo airport and Hurghada to Cairo',href:'/en/hurghada-cairo-transfer/'},
+    {t:'Marsa Alam airport and Hurghada to Marsa Alam',href:'/en/marsa-alam-airport-transfer/'},
+    {t:'Hurghada to Luxor and day trips',href:'/en/hurghada-luxor-transfers/'},
+    {t:'Safaga and Safaga port transfers',href:'/en/safaga-transfers/'}
+  ]},
 },
 de:{
   dir:'ltr', title:'One Way Limousine Hurghada | Flughafentransfer & Privatfahrten',
@@ -135,6 +149,13 @@ de:{
   avail:'Rund um die Uhr erreichbar · Hurghada',
   wmsg:'Guten Tag, ich möchte eine Fahrt mit One Way Limousine buchen.',
   seo:'One Way Limousine: privater Limousinenservice, Flughafentransfer Hurghada, Transfer Hurghada nach Kairo und Stadtfahrten mit 4-, 7- oder 14-Sitzer.',
-  footer:'One Way Limousine · Hurghada, Ägypten'
+  footer:'One Way Limousine · Hurghada, Ägypten',
+  svcPages:{over:'Leistungen im Detail',h:'Details zu jeder Leistung',items:[
+    {t:'Flughafentransfer Hurghada',href:'/en/hurghada-airport-transfer/'},
+    {t:'Flughafen Kairo und Hurghada nach Kairo',href:'/en/hurghada-cairo-transfer/'},
+    {t:'Flughafen Marsa Alam und Hurghada nach Marsa Alam',href:'/en/marsa-alam-airport-transfer/'},
+    {t:'Hurghada nach Luxor und Tagesausflüge',href:'/en/hurghada-luxor-transfers/'},
+    {t:'Safaga und Hafen Safaga',href:'/en/safaga-transfers/'}
+  ]},
 }
 };
