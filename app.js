@@ -107,6 +107,7 @@ function render(lang){
 
   <footer class="ft">
     <p>${t.seo}</p>
+    <div style="margin-top:14px"><a href="https://tourist.com/p/138800" target="_blank" rel="noopener"><img src="https://badge.tourist.com/badge/138800.svg?variant=horizontal&theme=dark&msg=plain&lang=en&v=2" height="56" alt="Tourist Friendly – tourist.com" style="border:0;height:56px;width:auto;max-width:none;display:inline-block"></a></div>
     <div class="links">
       <a href="${wa(t.wmsg)}" target="_blank" rel="noopener">WhatsApp ${PHONE}</a>
       <a href="mailto:onewaylimousineservice@gmail.com">onewaylimousineservice@gmail.com</a>
