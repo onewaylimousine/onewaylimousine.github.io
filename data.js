@@ -45,6 +45,7 @@ ar:{
   seo:'وان واي ليموزين: خدمة ليموزين وتوصيل مطار الغردقة، مشاوير الغردقة، ورحلات الغردقة القاهرة بعربيات ٤ أو ٧ أو ١٤ راكب.',
   footer:'وان واي ليموزين · الغردقة',
   svcPages:{over:'صفحات الخدمات',h:'تفاصيل كل خدمة',items:[
+    {t:'ليموزين الغردقة',href:'/ar/limousine-hurghada/'},
     {t:'توصيل مطار الغردقة',href:'/ar/hurghada-airport-transfer/'},
     {t:'مطار القاهرة والغردقة ⇄ القاهرة',href:'/ar/hurghada-cairo-transfer/'},
     {t:'مطار مرسى علم والغردقة ⇄ مرسى علم',href:'/ar/marsa-alam-airport-transfer/'},
@@ -98,6 +99,7 @@ en:{
   seo:'One Way Limousine: private limousine, Hurghada airport transfer, Hurghada to Cairo transfer and city rides, in 4, 7 or 14-seat cars.',
   footer:'One Way Limousine · Hurghada, Egypt',
   svcPages:{over:'Service pages',h:'Details for each service',items:[
+    {t:'Limousine Hurghada',href:'/en/limousine-hurghada/'},
     {t:'Hurghada airport transfers',href:'/en/hurghada-airport-transfer/'},
     {t:'Cairo airport and Hurghada to Cairo',href:'/en/hurghada-cairo-transfer/'},
     {t:'Marsa Alam airport and Hurghada to Marsa Alam',href:'/en/marsa-alam-airport-transfer/'},
